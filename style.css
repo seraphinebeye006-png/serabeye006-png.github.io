@@ -1,0 +1,338 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Poppins, sans-serif;
+    color: #181E4B;
+}
+
+.menu{
+    width: 90%;
+    margin: auto;
+    padding: 25px 0;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu ul{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+.menu a{
+    text-decoration: none;
+    color: black;
+}
+.connexion{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.connexion button{
+    padding: 10px 20px;
+    border: 1px solid black;
+    background: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.accueil{
+    width: 90%;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 60px 0;
+}
+.texte{
+    width: 50%;
+}
+.orange{
+    color: #DF6951;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.texte h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.texte p{
+    margin-bottom: 20px;
+    color: #5E6282;
+}
+
+.boutons{
+    display: flex;
+    gap: 20px;
+}
+
+.jaune{
+    background: #F1A501;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.play{
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.image{
+    width: 50%;
+}
+
+.image img{
+    width: 100%;
+}
+
+.service{
+    width: 90%;
+    margin: auto;
+    padding: 80px 0;
+    text-align: center;
+}
+.titre{
+    color: #5E6282;
+    margin-bottom: 15px;
+}
+.service h2{
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.cartes{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.carte{
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+.carte h3{
+    margin-bottom: 15px;
+}
+.carte p{
+    color: #5E6282;
+}
+.carte img{
+    width: 80px;
+    height: 80px;
+    margin-bottom: 20px;
+}
+.destination{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+    padding: 80px 0;
+}
+.destination h2{
+    font-size: 40px;
+    margin-bottom: 50px;
+}
+.voyages{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+.voyage{
+    width: 300px;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+.voyage img{
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+}
+.voyage h3{
+    margin: 15px 0;
+}
+.voyage p{
+    margin-bottom: 20px;
+    color: #5E6282;
+}
+
+.reservation{
+    width: 90%;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 80px 0;
+}
+.gauche{
+    width: 50%;
+}
+.gauche h2{
+    font-size: 40px;
+    margin-bottom: 30px;
+}
+.etape{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+.etape i{
+    font-size: 22px;
+    color: orange;
+}
+.etape p{
+    color: #5E6282;
+}
+.droite{
+    width: 40%;
+}
+.grece{
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+.grece img{
+    width: 100%;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+.grece p{
+    margin-top: 10px;
+    color: #5E6282;
+}
+
+.avis{
+    width: 90%;
+    margin: auto;
+    padding: 80px 0;
+}
+.avis h2{
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 40px;
+}
+.commentaire{
+    max-width: 600px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.1);
+}
+.commentaire p{
+    margin-bottom: 20px;
+    color: #5E6282;
+}
+.commentaire span{
+    color: #5E6282;
+}
+
+.partenaires{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:80px 0;
+}
+.partenaires div{
+    font-size:28px;
+    font-weight:600;
+    color:#5e6282;
+}
+
+
+.abonnement{
+    width: 90%;
+    margin: 80px auto;
+    text-align: center;
+    background: #F3F3FD;
+    padding: 60px;
+    border-radius: 30px;
+}
+
+.abonnement h2{
+    margin-bottom: 30px;
+}
+.abonnement form{
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+.abonnement input{
+    width: 300px;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+}
+.abonnement button{
+    padding: 15px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #FF7D68;
+    color: white;
+    cursor: pointer;
+}
+
+footer{
+    width: 90%;
+    margin: auto;
+    padding: 60px 0;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer h3{
+    margin-bottom: 15px;
+}
+
+footer p{
+    margin-bottom: 10px;
+    color: #5E6282;
+}
+
+
+
+@media(max-width:768px){
+
+    .menu,
+    .accueil,
+    .reservation,
+    footer{
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+    .cartes,
+    .voyages,
+    .partenaires{
+        flex-direction: column;
+        align-items: center;
+    }
+    .texte,
+    .image,
+    .gauche,
+    .droite{
+        width: 100%;
+    }
+    .texte h1{
+        font-size: 40px;
+    }
+    .abonnement form{
+        flex-direction: column;
+    }
+    .abonnement input{
+        width: 100%;
+    }
+}
